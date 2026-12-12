@@ -1,6 +1,9 @@
 # build output
 dist/
 
+# cf local state + generated types
+.cloudflare/
+
 # generated types
 .astro/
 
